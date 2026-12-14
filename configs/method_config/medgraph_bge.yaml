@@ -1,0 +1,23 @@
+method_name: "medgraph"
+method_type: "agentic"
+description: "MedGraph: clinical fact graph memory"
+
+model:
+  provider: "openai"
+  name: "gpt-5.1"
+  temperature: 0.3
+  max_completion_tokens: 10000
+
+agent_params:
+  extract_model: "gpt-6-luna"
+  extract_max_tokens: 8000
+  fallback_k: 4
+  min_struct_evidence: 2
+  use_subject_isolation: true
+  use_profile: true
+  use_state_chain: true
+  use_fallback: true
+
+embedding:
+  provider: "local"
+  model: "models/bge-small-zh-v1.5"

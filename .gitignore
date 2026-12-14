@@ -1,0 +1,21 @@
+# secrets
+*.env
+.env
+api*.txt
+*key*.txt
+
+# python
+__pycache__/
+*.pyc
+
+# outputs, caches, models, data
+outputs/
+extract_cache/
+models/
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
